@@ -1,0 +1,3 @@
+My name is Md Raisul Islam Rimon.
+This folder contain basic stuffs on gradio.
+We can call Gradio as a nice python package.
